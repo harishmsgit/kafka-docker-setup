@@ -36,6 +36,7 @@ This repository demonstrates how to set up Apache Kafka 4.0 using KRaft mode (no
 6. **Stop Kafka and remove volumes**  
    ```bash
    docker compose down -v
+   docker-compose up -d
    ```
 
 7. **Manually stop and remove Kafka containers (optional)**  
